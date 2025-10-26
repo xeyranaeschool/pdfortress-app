@@ -1,4 +1,17 @@
 {
-  "indexes": [],
+  "indexes": [{
+  "collectionGroup": "statements",
+  "queryScope": "COLLECTION",
+  "fields": [
+    {
+      "fieldPath": "customerId",
+      "order": "ASCENDING"
+    },
+    {
+      "fieldPath": "createdAt",
+      "order": "DESCENDING"
+    }
+  ]
+}],
   "fieldOverrides": []
 }

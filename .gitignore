@@ -83,3 +83,9 @@ build
 # OS-specific
 .DS_Store
 Thumbs.db
+
+serviceAccountKey.json
+
+/frontend/node_modules
+/frontend/dist
+/frontend/.env

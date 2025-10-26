@@ -1,0 +1,16 @@
+/* frontend/src/pages/Home.css */
+:root {
+  --blue-700: #1e3a8a;
+  --blue-500: #3b82f6;
+  --purple-700: #6d28d9;
+  /* ... paste all content from your Home.css file ... */
+}
+/* ... all other styles from your file ... */
+.home-page .trusted-section p span {
+  display: block;
+  margin-top: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--line);
+  text-align: right;
+}
